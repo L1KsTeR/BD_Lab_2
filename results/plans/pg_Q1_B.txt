@@ -1,0 +1,13 @@
+Sort  (cost=26.87..26.88 rows=6 width=24) (actual time=0.007..0.008 rows=28 loops=1)
+  Sort Key: id
+  Sort Method: quicksort  Memory: 26kB
+  Buffers: shared hit=30
+  ->  Bitmap Heap Scan on tracking_events  (cost=4.34..26.79 rows=6 width=24) (actual time=0.002..0.006 rows=28 loops=1)
+        Recheck Cond: (parcel_id = 1)
+        Heap Blocks: exact=28
+        Buffers: shared hit=30
+        ->  Bitmap Index Scan on idx_events_parcel  (cost=0.00..4.34 rows=6 width=0) (actual time=0.001..0.001 rows=28 loops=1)
+              Index Cond: (parcel_id = 1)
+              Buffers: shared hit=2
+Planning Time: 0.006 ms
+Execution Time: 0.010 ms

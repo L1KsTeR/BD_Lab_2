@@ -1,0 +1,17 @@
+Darwin arm64 Python 3.13.7 SQLite 3.50.4 seed 42
+sqlite small [500, 20, 2000, 10000] delivered 0.8
+sqlite small indexes_ms 4.356
+server_version 15.20 (Homebrew)
+work_mem 4MB
+shared_buffers 128MB
+pg small [500, 20, 2000, 10000] delivered 0.8
+pg small indexes_ms 4.458
+small OK {'Q1': 28, 'Q2': 1600, 'Q3': 10, 'Q4': 20}
+sqlite large [5000, 20, 20000, 100000] delivered 0.8
+sqlite large indexes_ms 51.058
+server_version 15.20 (Homebrew)
+work_mem 4MB
+shared_buffers 128MB
+pg large [5000, 20, 20000, 100000] delivered 0.8
+pg large indexes_ms 36.68
+large OK {'Q1': 28, 'Q2': 16000, 'Q3': 10, 'Q4': 20}

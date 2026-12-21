@@ -1,0 +1,4 @@
+9 0 59 SCAN w
+11 0 145 SEARCH e USING INDEX idx_events_warehouse (warehouse_id=?)
+53 0 0 USE TEMP B-TREE FOR count(DISTINCT)
+56 0 0 USE TEMP B-TREE FOR ORDER BY

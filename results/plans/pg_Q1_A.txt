@@ -1,0 +1,10 @@
+Sort  (cost=1986.08..1986.09 rows=6 width=24) (actual time=2.131..2.131 rows=28 loops=1)
+  Sort Key: id
+  Sort Method: quicksort  Memory: 26kB
+  Buffers: shared hit=736
+  ->  Seq Scan on tracking_events  (cost=0.00..1986.00 rows=6 width=24) (actual time=0.058..2.129 rows=28 loops=1)
+        Filter: (parcel_id = 1)
+        Rows Removed by Filter: 99972
+        Buffers: shared hit=736
+Planning Time: 0.007 ms
+Execution Time: 2.133 ms
